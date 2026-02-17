@@ -35,3 +35,8 @@ class Validator:
             return False
             
         return True
+    
+    def return_conf(self):
+        return self.conf
+
+    

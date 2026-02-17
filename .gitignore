@@ -1,0 +1,15 @@
+# --- Python specific ---
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+tests/
+
+# --- Secrets and Configs ---
+.env
+config.txt
+
+# --- OS specific ---
+.DS_Store
+Thumbs.db
