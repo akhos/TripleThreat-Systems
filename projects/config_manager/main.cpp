@@ -1,7 +1,8 @@
 #include <iostream>
 #include <fstream>
 #include <string>
-#include "Config.hpp" // Ensure you created this hpp file!
+#include "Config.hpp"
+#include "profile.hpp"
 
 // ToDo: Update these paths to current folder
 constexpr std::string_view CONFIG_FILE_PATH = "../../tests/config.txt";
